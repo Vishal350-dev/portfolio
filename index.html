@@ -4,11 +4,270 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vishal Dubey</title>
+    <title>Vishal Dubey | Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <!-- REMIX icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
 </head>
 
 <body>
-    <p>This is a Portfolio of Vishal Dubey. </p>
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top navbar-glass">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home"><i class="ri-flashlight-line align-middle me-2"></i>Vishal Dubey</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero d-flex align-items-center">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-7 text-white">
+                    <span class="eyebrow"><i class="ri-flashlight-line me-2"></i>Web Portfolio</span>
+                    <h1 class="display-5 fw-bold">Hi, I'm Vishal Dubey</h1>
+                    <p class="lead">BCA Computer Science student passionate about web development, data structures, and
+                        building user-friendly digital experiences.</p>
+                    <p class="mb-4">I create responsive portfolio websites, web applications, and technical solutions
+                        using modern tools and best practices.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="#contact" class="btn btn-light btn-lg btn-pill">Contact Me <i class="ri-send-plane-2-line ms-2"></i></a>
+                        <a href="#projects" class="btn btn-outline-light btn-lg btn-pill">View Projects <i class="ri-arrow-right-line ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center mt-4 mt-lg-0">
+                    <div class="profile-card p-4 rounded-4">
+                        <div class="avatar mb-3">
+                            <i class="ri-user-heart-line"></i>
+                        </div>
+                        <h2 class="h4 fw-bold">Computer Science Student</h2>
+                        <p class="mb-3">BCA | Problem Solver | Frontend Enthusiast</p>
+                        <ul class="list-unstyled text-start contact-list mb-0">
+                            <li><i class="ri-map-pin-line"></i> India</li>
+                            <li><i class="ri-book-open-line"></i> Bachelor of Computer Applications</li>
+                            <li><i class="ri-code-s-slash-line"></i> Web Development, JavaScript, UX</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="py-5">
+        <section class="container mb-5 reveal">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 hover-float">
+                        <div class="card-body">
+                            <div class="icon-box mb-3"><i class="ri-user-3-fill"></i></div>
+                            <h5 class="card-title section-title">About Me</h5>
+                            <p class="card-text">I am a dedicated BCA student with strong fundamentals in computer
+                                science, programming, and web technologies. I enjoy turning ideas into clean, functional
+                                web applications.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 hover-float">
+                        <div class="card-body">
+                            <div class="icon-box mb-3"><i class="ri-stack-line"></i></div>
+                            <h5 class="card-title section-title">Skills</h5>
+                            <p class="card-text mb-1"><i class="ri-checkbox-circle-line me-2"></i>HTML, CSS, Bootstrap, JavaScript</p>
+                            <p class="card-text mb-1"><i class="ri-checkbox-circle-line me-2"></i>React basics, Git, Responsive Design</p>
+                            <p class="card-text"><i class="ri-checkbox-circle-line me-2"></i>Problem solving, teamwork, time management</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 hover-float">
+                        <div class="card-body">
+                            <div class="icon-box mb-3"><i class="ri-target-line"></i></div>
+                            <h5 class="card-title section-title">Goals</h5>
+                            <p class="card-text">Build strong technical projects, gain internship experience, and
+                                contribute to meaningful web solutions that improve user experience.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="container mb-5 reveal">
+            <div class="mb-4 text-center">
+                <h2 class="section-title"><i class="ri-archive-line me-2"></i>Projects</h2>
+                <p class="text-muted">A few web and academic projects showcasing my skills.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card project-card border-0 shadow-sm h-100 hover-float">
+                        <div class="card-body">
+                            <div class="card-tag"><i class="ri-computer-line"></i> Portfolio</div>
+                            <h5 class="card-title">Personal Portfolio Website</h5>
+                            <p class="card-text">A responsive portfolio site built with Bootstrap to showcase skills,
+                                projects, and contact details.</p>
+                            <p class="mb-0"><strong>Tech:</strong> HTML, CSS, Bootstrap</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card project-card border-0 shadow-sm h-100 hover-float">
+                        <div class="card-body">
+                            <div class="card-tag"><i class="ri-stack-line"></i> Dashboard</div>
+                            <h5 class="card-title">Student Management Dashboard</h5>
+                            <p class="card-text">A frontend dashboard to manage student information, attendance, and
+                                assignments.</p>
+                            <p class="mb-0"><strong>Tech:</strong> Bootstrap, JavaScript</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card project-card border-0 shadow-sm h-100 hover-float">
+                        <div class="card-body">
+                            <div class="card-tag"><i class="ri-question-answer-line"></i> Quiz</div>
+                            <h5 class="card-title">Quiz Application</h5>
+                            <p class="card-text">An interactive quiz app with multiple-choice questions, scoring, and
+                                feedback.</p>
+                            <p class="mb-0"><strong>Tech:</strong> HTML, CSS, JavaScript</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card project-card border-0 shadow-sm h-100 hover-float">
+                        <div class="card-body">
+                            <div class="card-tag"><i class="ri-book-mark-line"></i> Tracker</div>
+                            <h5 class="card-title">Library Book Tracker</h5>
+                            <p class="card-text">A project to track books, issue records, and basic library management
+                                features.</p>
+                            <p class="mb-0"><strong>Tech:</strong> HTML, CSS, JS</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="container mb-5 reveal">
+            <div class="mb-4 text-center">
+                <h2 class="section-title"><i class="ri-briefcase-line me-2"></i>Experience</h2>
+                <p class="text-muted">Learning and hands-on experience through academic projects and internships.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm h-100 hover-float">
+                        <div class="card-body">
+                            <div class="card-tag"><i class="ri-booklet-line"></i> Academic</div>
+                            <h5 class="card-title">Academic Project Work</h5>
+                            <p class="card-text">Built web apps and tools as part of coursework, focusing on responsive
+                                interfaces and clean code.</p>
+                            <p class="mb-0"><strong>Duration:</strong> 2024 - Present</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm h-100 hover-float">
+                        <div class="card-body">
+                            <div class="card-tag"><i class="ri-discuss-line"></i> Training</div>
+                            <h5 class="card-title">Internship / Training</h5>
+                            <p class="card-text">Gained practical experience with coding standards and teamwork during
+                                training programs.</p>
+                            <p class="mb-0"><strong>Focus:</strong> Web development fundamentals, JavaScript, project
+                                collaboration</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education" class="container mb-5 reveal">
+            <div class="mb-4 text-center">
+                <h2 class="section-title"><i class="ri-graduation-cap-line me-2"></i>Education</h2>
+                <p class="text-muted">Formal academic credentials and key studies in computer science.</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm hover-float">
+                        <div class="card-body">
+                            <div class="card-tag"><i class="ri-booklet-line"></i> Degree</div>
+                            <h5 class="card-title">Bachelor of Computer Applications (BCA)</h5>
+                            <p class="card-text mb-2">Pursuing BCA with coursework in programming, database systems, web
+                                development, and computer networks.</p>
+                            <p class="mb-0"><strong>Institution:</strong> [Your College Name]</p>
+                            <p><strong>Year:</strong> 2023 - Present</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="container mb-5 reveal">
+            <div class="mb-4 text-center">
+                <h2 class="section-title"><i class="ri-mail-line me-2"></i>Contact</h2>
+                <p class="text-muted">Send a message to connect or request more details about my work.</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card border-0 shadow-sm hover-float">
+                        <div class="card-body">
+                            <div class="row gy-4">
+                                <div class="col-md-5 contact-info">
+                                    <div class="info-item"><i class="ri-mail-send-line"></i> hello@vishaldubey.com</div>
+                                    <div class="info-item"><i class="ri-phone-line"></i> +91 98765 43210</div>
+                                    <div class="info-item"><i class="ri-linkedin-line"></i> linkedin.com/in/vishal-dubey</div>
+                                </div>
+                                <div class="col-md-7">
+                                    <form>
+                                        <div class="mb-3">
+                                            <label for="name" class="form-label">Name</label>
+                                            <input type="text" class="form-control" id="name" placeholder="Your name">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="email" class="form-label">Email</label>
+                                            <input type="email" class="form-control" id="email" placeholder="you@example.com">
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="message" class="form-label">Message</label>
+                                            <textarea class="form-control" id="message" rows="5"
+                                                placeholder="Write your message..."></textarea>
+                                        </div>
+                                        <button type="submit" class="btn btn-primary btn-lg w-100">Send Message</button>
+                                    </form>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="py-4">
+        <div class="container text-center">
+            <p class="mb-2">© 2026 Vishal Dubey. All rights reserved.</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a class="footer-link" href="#contact"><i class="ri-mail-line me-2"></i>Contact</a>
+                <a class="footer-link" href="https://linkedin.com" target="_blank"><i class="ri-linkedin-box-line me-2"></i>LinkedIn</a>
+                <a class="footer-link" href="https://github.com" target="_blank"><i class="ri-github-line me-2"></i>GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
 </body>
 
 </html>
